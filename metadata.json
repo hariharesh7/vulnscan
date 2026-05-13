@@ -1,0 +1,6 @@
+{
+  "name": "VulnScan Pro",
+  "description": "An educational vulnerability scanner that checks for open ports, weak service configurations, and outdated web server software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
